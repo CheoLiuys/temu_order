@@ -670,7 +670,7 @@
                 const response = await fetch('https://api.coze.cn/v1/workflow/run', {
                     method: 'POST',
                     headers: {
-                        'Authorization': 'Bearer sat_bWQlSZuwFsnWGZqJmdR5F8RdklWegJJrFRq36ZfruWryh8erEujvxHuWuePR3hp6',
+                        'Authorization': 'Bearer <COZE TOKEN>',
                         'Content-Type': 'application/json'
                     },
                     body: JSON.stringify(requestData)
