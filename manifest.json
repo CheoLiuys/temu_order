@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Temu订单统计插件",
+  "version": "1.0",
+  "description": "用于统计订单数量及金额，生成订单详情图",
+  "content_scripts": [
+    {
+      "matches": ["http://erp.funhan.cn/*", "https://agentseller.temu.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ]
+}
